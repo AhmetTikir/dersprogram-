@@ -9,6 +9,7 @@ okulunuzun discord grubunda bulunan ve size ders programını gönderen bir robo
 ## Dosyanın yapısı:
 >bot.py
 >logic.py
+>config.py
 >README.md
 >images:
 >9.png
